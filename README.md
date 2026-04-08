@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**subhankardas0724/subhankardas0724** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Subhankar, I'm a web developer and tech enthusiast from India. I love building clean, useful, and modern projects, and exploring new technologies in web development and AI.
 
-Here are some ideas to get you started:
+🌱 Currently Learning
+- Advanced **JavaScript**, **React**, **Vite**
+- Full-stack development (**Node.js**, **Express**, **MongoDB**)
+- AI & Machine Learning basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Skills
+  - **Languages:** HTML, CSS, JavaScript, Python
+  - **Frameworks/Libraries:** React, Tailwind CSS, Vite  
+  - **Tools:** Git, GitHub, VS Code, Chrome DevTools  
+  - **Other:** UI/UX Design, Responsive Design, Firebase
+
+📫 Contact
+- Email: subhankardas2069@gmail.com 
+- LinkedIn: [https://www.linkedin.com/in/subhankar-das-609158389/]
