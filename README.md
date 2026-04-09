@@ -15,4 +15,5 @@ I'm Subhankar, I'm a web developer and tech enthusiast from India. I love buildi
 
 📫 Contact
 - Email: subhankardas2069@gmail.com 
-- LinkedIn: [https://www.linkedin.com/in/subhankar-das-609158389/]
+- LinkedIn: https://www.linkedin.com/in/subhankar-das-609158389/
+  
